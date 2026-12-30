@@ -1,0 +1,8 @@
+{
+  "name": "MAKON — Architecture & Interior Design Studio",
+  "description": "Minimalist architecture, interior design, and full-service construction studio based in Uzbekistan. Space. Form. Meaning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
